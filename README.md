@@ -1,68 +1,38 @@
-<div align="center">
+# Yunus Esad
 
-  
-  <a href="https://linkedin.com/in/yunus-esad-5a2554395">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:yunus8asad@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+**Full-Stack Software Engineer** · Computer Engineering Graduate (Istanbul, Turkey)  
+Building production TypeScript web applications, layered Node.js/PostgreSQL APIs, and reproducible deep learning pipelines.
 
-  <br><br>
-
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=550&height=50&lines=Hello%2C+There!+%F0%9F%91%8B;I%27m+Yunus+Esad;Computer+Engineer;Software+%26+Backend+Developer;AI+%26+Deep+Learning+Specialist">
-  </a>
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yunus-esad-eng/)
+[![Email](https://img.shields.io/badge/Email-yunus8asad%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:yunus8asad@gmail.com)
 
 ---
 
-### 👨‍💻 About Me
+### Selected Projects
 
-Hi! I'm **Yunus Esad** — a **Computer Engineer** graduated from **Karamanoğlu Mehmetbey University** in Turkey 🇹🇷 with a GPA of **3.19 / 4.00**.
-
-- 🎓 **Education**: B.Sc. in Computer Engineering (GPA: 3.19 / 4.00)
-- 🧠 **Specialization**: Deep Learning (CNNs), Computer Vision, EEG Medical Signal Processing & Backend Software Systems.
-- 💻 **Tech Stack**: Python (TensorFlow, Keras, OpenCV), C# (.NET/Windows Forms), PHP, JavaScript, MySQL, IoT.
-- 🌐 **Languages Spoken**: Native Arabic & Turkish | Professional Working English.
-- 🌐 **Live Portfolio**: Explore my interactive multi-language web portfolio at [eng-younesasaad.github.io/portf/](https://eng-younesasaad.github.io/portf/)
-
----
-
-### 🚀 Key Projects & Research
-
-| Project | Technologies | Key Metrics / Description |
-| :--- | :--- | :--- |
-| 🧠 **[Deep Learning for Seizure Prediction](https://eng-younesasaad.github.io/portf/#projects)** | Python, TensorFlow, Keras, EEG | Graduation Project: 2D-CNN pipeline predicting seizures from CHB-MIT EEG signals with **95.21% mean accuracy** and **99.28% recall**. |
-| 🔥 **[Real-Time Fire Detection System](https://eng-younesasaad.github.io/portf/#projects)** | Python, TensorFlow, OpenCV, IoT | Real-time fire detection CNN trained on camera feeds (**~98% accuracy**) with OpenCV dynamic UI and IoT sensor triggers. |
-| 📚 **[Library Management System](https://eng-younesasaad.github.io/portf/#projects)** | C#, .NET, Windows Forms, MySQL | Full-featured desktop management system with backend MySQL database logic and CRUD operations. |
+| Project | Stack | Highlights | Links |
+| :--- | :--- | :--- | :--- |
+| **CRUMÉA** | `Next.js 15` `React 19` `TypeScript` `Express 5` `PostgreSQL` `Prisma` `Redis` `Docker` | Full-stack luxury artisan bakery storefront & layered REST API with Argon2/JWT RBAC auth, Zod validation, Vitest & Playwright tests. | [Live](https://crumea.vercel.app/) · [API](https://crumea-api.onrender.com/api/health) · [Frontend](https://github.com/Eng-younesAsaad/CRUMEA_Shop) · [Backend](https://github.com/Eng-younesAsaad/crumea-api) |
+| **Jiwar** *(Hackathon Winner)* | `Next.js` `TypeScript` `Tailwind CSS` `Prisma` `PostgreSQL` | Public RTL Arabic frontend (`feat/frontend-ui`) for a neighborhood group-buying platform with live price-drop tracking and pickup passes (`JW-XXXX`). | [Live](https://jiwaro.com/) · [Code](https://github.com/Basel-brg/Jiwar) |
+| **SLAYY** *(4-Dev, 4h Hackathon)* | `Next.js` `TypeScript` `Tailwind CSS` `Neon` `Firebase Auth` | Interactive "Try the Look" fashion storefront featuring full-body cutout UI, zero-scroll stage, swipe selectors, and bundle discounts. | [Live](https://slayy.site/) · [Code](https://github.com/Basel-brg/slayy) |
+| **Epileptic Seizure Prediction** | `Python` `TensorFlow` `Keras` `2D-CNN` `EEG` | B.Sc. Graduation Project: patient-specific 2D-CNN on CHB-MIT EEG spectrograms achieving **95.21% accuracy** and **99.28% recall** (7-fold LOSO). | [Code](https://github.com/Eng-younesAsaad/epileptic-seizure-prediction-cnn) |
+| **Fire Detection Classifier** | `Python` `TensorFlow` `Keras` `MobileNetV2` `Scikit-Learn` | Binary image classification pipeline using frozen ImageNet MobileNetV2 transfer learning, stratified 80/10/10 splits, augmentation, and error analysis. | [Code](https://github.com/Eng-younesAsaad/fire-detection-system) |
 
 ---
 
-### 🛠️ Skills & Technologies
+### Technical Stack
 
-<div align="center">
-
-| Category | Technologies |
+| Area | Technologies |
 | :--- | :--- |
-| **Languages** | `Python` `C#` `PHP` `JavaScript` `C++` `Java` `MATLAB` |
-| **AI & Data Science** | `TensorFlow` `Keras` `OpenCV` `CNNs` `Deep Learning` `NumPy` `Pandas` `Scikit-Learn` |
-| **Backend & Web** | `C# (.NET)` `MySQL` `REST APIs` `OOP` `HTML5/CSS3` `Node.js` |
-| **Tools & IoT** | `Git & GitHub` `VS Code` `Visual Studio` `IoT Architecture` `Sensors` |
-
-</div>
+| **Frontend** | TypeScript (Strict), Next.js 15 (App Router), React 19, Tailwind CSS v4, shadcn/ui, Vite, React Hook Form, Zod |
+| **Backend & Data** | Node.js (ESM), Express 5, PostgreSQL (Neon), Prisma ORM, Redis (`ioredis`), Argon2, JWT (`jose`), RESTful APIs, MySQL |
+| **Testing & DevOps** | Vitest, React Testing Library, Playwright (E2E), Docker & Docker Compose, Vercel, Render, Postman, Linux, Git/PR Workflows |
+| **AI / ML & Foundations** | Python, TensorFlow, Keras, PyTorch, Scikit-Learn, NumPy, Pandas, C# (.NET), PHP |
 
 ---
 
-### 📊 GitHub Activity & Stats
+### Background
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Eng-younesAsaad&show_icons=true&theme=react&hide_border=true&count_private=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eng-younesAsaad&layout=compact&theme=react&hide_border=true" width="48%" />
-</div>
-
----
-
-<div align="center">
-  <sub>Designed & Developed with passion by Yunus Esad</sub>
-</div>
+- **Education:** B.Sc. in Computer Engineering — Karamanoğlu Mehmetbey University (June 2026 · GPA: 3.19 / 4.00)
+- **Internships:** IT Systems & Infrastructure Intern at KMU Bilgi İşlem (2025) · Full-Stack Web Development Intern at MS Bit Software, Istanbul (2024)
+- **Languages:** Arabic (Native) · Turkish (Full Professional / C2) · English (Professional Working Proficiency)
